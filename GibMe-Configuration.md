@@ -15,6 +15,7 @@
    - `minecraft:stone:0`
    - `minecraft:diamond@8`
    - `minecraft:log`
+ - If no metadata is defined, it will default to 0. If no amount is defined, it will default to 1.
 
 ### Replace Give Command Message
  - This intercepts vanilla's give command message and replaces it with a custom gib message.
