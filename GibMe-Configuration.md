@@ -12,6 +12,7 @@
  - This is the list of items used when the player is given an item
  - The entry syntax is `modid:name:metadata@amount`
  - Both metadata and amount are optional. For example, the following are all valid entries:
+   - `minecraft:wool:14@64`
    - `minecraft:stone:0`
    - `minecraft:diamond@8`
    - `minecraft:log`
